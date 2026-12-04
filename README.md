@@ -13,14 +13,11 @@ Information Systems Student and Software Developer.
 ### Backend
 - PHP
 - Laravel
-- C#
-- ASP.NET Core
 - REST API
 
 ### Database
 - MySQL
 - SQL Server
-- PostgreSQL
 
 ### Frontend
 - HTML
